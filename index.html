@@ -354,7 +354,8 @@ tbody tr:hover .td-thumb img{transform:scale(1.15);}
 <script>
 const DATA_KEY = 'lego_gen_items_v1';
 const SOURCE = [];
-const IMG_SET = num => `https://img.bricklink.com/ItemImage/ON/0/${encodeURIComponent(num)}-1.png`;
+const IMG_OVERRIDE = {'6641299':'https://img.bricklink.com/ItemImage/SN/0/5010172-1.original.png'};
+const IMG_SET = num => IMG_OVERRIDE[num] || `https://img.bricklink.com/ItemImage/ON/0/${encodeURIComponent(num)}-1.png`;
 const BE_URL = num => `https://www.brickeconomy.com/set/${encodeURIComponent(num)}-1/`;
 const GH_TOKEN_KEY = 'lego_gen_gh_token';
 const GH_OWNER_KEY = 'lego_gen_gh_owner';
